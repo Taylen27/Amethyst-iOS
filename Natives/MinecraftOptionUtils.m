@@ -17,10 +17,17 @@
     [options setKey:@"overrideWidth" value:@(windowWidth)];
     [options setKey:@"overrideHeight" value:@(windowHeight)];
     // Default settings for performance
-    [options setDefaultForKey:@"mipmapLevels" value:@"0"];
-    [options setDefaultForKey:@"particles" value:@"1"];
-    [options setDefaultForKey:@"renderDistance" value:@"2"];
+    [options setDefaultForKey:@"biomeBlendRadius" value:@"3"];
+    [options setDefaultForKey:@"mipmapLevels" value:@"1"];
+    [options setDefaultForKey:@"particles" value:@"0"];
+    [options setDefaultForKey:@"renderDistance" value:@"7"];
     [options setDefaultForKey:@"simulationDistance" value:@"5"];
+    [options setDefaultForKey:@"entityDistanceScaling" value:@"0.5"];
+    [options setDefaultForKey:@"graphicsMode" value:@"1"];
+    [options setDefaultForKey:@"entityShadows" value:@"false"];
+    // default accessibility settings
+    [options setDefaultForKey:@"fov" value:@"0.5"];
+    [options setDefaultForKey:@"bobView" value:@"false"];
     [options save];
 }
 

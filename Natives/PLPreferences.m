@@ -19,7 +19,7 @@
         }.mutableCopy,
         @"video": @{ // Video & Audio
             @"renderer": @"auto",
-            @"resolution": @(100),
+            @"resolution": @(75),
             @"max_framerate": @YES,
             @"performance_hud": @NO,
             @"fullscreen_airplay": @YES,
@@ -80,7 +80,7 @@
 
         defaults[@"java"][@"manage_runtime"] = @""; // stub
         defaults[@"debug"] = @{
-            @"debug_always_attached_jit": @NO,
+            @"debug_always_attached_jit": @YES, // probably better turned on since the pip is gone
             @"debug_skip_wait_jit": @NO,
             @"debug_hide_home_indicator": @NO,
             @"debug_ipad_ui": @(realUIIdiom == UIUserInterfaceIdiomPad),

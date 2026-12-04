@@ -276,6 +276,10 @@ int launchJVM(NSString *username, id launchTarget, int width, int height, int mi
     // Disable Forge 1.16.x early progress window
     margv[++margc] = "-Dfml.earlyprogresswindow=false";
 
+    // disable sodiums lwjgl check
+    // probaby not needed since ive only seen it appear in 26.3 but just to be safe ig
+    margv[++margc] = "-Dsodium.checks.issue2561=false";
+
     // Load java
     NSString *libjlipath8 = [NSString stringWithFormat:@"%@/lib/jli/libjli.dylib", javaHome]; // java 8
     NSString *libjlipath11 = [NSString stringWithFormat:@"%@/lib/libjli.dylib", javaHome]; // java 11+
