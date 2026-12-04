@@ -1,10 +1,6 @@
 name: Development build
 
 on:
-  pull_request:
-    branches-ignore:
-      - 'l10n_main'
-    types: [opened, reopened]
   push:
     branches-ignore:
       - 'l10n_main'
@@ -12,14 +8,14 @@ on:
 
 jobs:
   build:
+    if: github.actor == 'Taylen27'
     name: Development build
     strategy:
       matrix:
         include:
           - platform: 2
             platform_name: ios
-    
-    runs-on: Macos-latest
+    runs-on: self-hosted
     steps:
       - name: Remove work folders
         run: |
